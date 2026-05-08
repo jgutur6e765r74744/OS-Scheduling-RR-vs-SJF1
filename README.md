@@ -1,29 +1,27 @@
-# Round Robin vs Preemptive SJF Simulator
+CPU Scheduling Simulato
+Project Description:
+This project is a high-fidelity CPU Scheduling Simulator designed to analyze and compare two core operating system algorithms:
 
- Team Members
-- Name: __________ | ID: __________
-- Name: __________ | ID: __________
+Round Robin (RR): A preemptive algorithm focusing on time-sharing and fairness.
 
----
+Preemptive Shortest Job First (SJF): Also known as SRTF, focusing on minimizing average waiting time.
 
-## 🚀 Project Description
-This project is a CPU Scheduling Simulator that compares:
-- Round Robin (RR)
-- Preemptive Shortest Job First (SJF)
+The system features a Python-based GUI that allows users to input process workloads, visualize execution flow via Gantt Charts, and export detailed performance reports in PDF format. 
 
-It includes a GUI, Gantt Charts, performance comparison, and PDF export.
+ Requirements & Installation
+ 
+  1:Installation:
+ Build and Run Steps 
 
----
+Since this project is developed in **Python**, there is no explicit "build" or compilation step. However, please follow these steps to set up the environment and run the application:
 
-## ✨ Features
-- Graphical User Interface (Tkinter)
-- Gantt Chart Visualization (Matplotlib)
-- CPU Scheduling Algorithms (RR & SJF)
-- Performance Comparison
-- PDF Report Export
+1. Prerequisites (Setup)
+- Install **Python 3.8** or higher.
+- Ensure `pip` (Python package installer) is added to your system's PATH.
 
----
-
-## ▶️ How to Run
-1. Install Python 3.x
-2. Install dependencies:
+ 2. Install Dependencies
+Open your terminal or command prompt and run:
+bash
+pip install matplotlib fpdf
+3:run :
+python src/gui/app.py
